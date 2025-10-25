@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --col:rgb(255, 69, 128);
+}
+.nav1{
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--col);
+    color: aliceblue;
+    padding: 2px 0px;
+
+}
+.nav1 p{
+    font-size: 12px;
+}
+.i1 i{
+    color: aliceblue;
+    padding-left: 4px;
+    
+}
+
+.nav2{
+    display: flex;
+    padding: 20px 50px;
+    justify-content: space-around;
+}
+.nav2 p{
+    font-weight: 700;
+    font-family: sans-serif;
+    /* color:transparent;
+     
+    background-color: linear-gradient(50deg,white,rgb(255, 69, 128));
+    -webkit-background-clip: text; */
+}
+.sub1 a{
+    text-transform:uppercase;
+    text-decoration: none;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+    padding-left: 7px;
+}
+.sub1 a:hover{
+    color: var(--col);
+    text-decoration: underline var(--col);
+    padding: 0px 3px;
+}
+.nav2 p{
+    font-size: 15px;
+    font-family: sans-serif;
+}
+.sub2{
+    background-image: url("img/bg1.jpg");
+    height: 445px;
+    width: 1158px;
+    background-size: cover;
+    position: relative;
+    display: flex;
+    /* justify-content: space-around; */
+}
+.sub2 .form1 p{
+    padding-bottom: 10px;
+    padding-left: 10px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.sub2 .form1{
+    /* position:absolute; */
+    height: 230px;
+    width: 300px;
+    background-color: rgb(240, 248, 255);
+    padding: 20px 20px;
+    left: 300px;
+    bottom: 300px;
+    margin-top: 150px;
+    margin-left: 150px;
+    margin-right: 100px;
+    display: inline;
+    justify-content: space-evenly;
+    align-items: center;
+    
+
+}
+
+.form1 input,select{
+    padding: 5px 5px;
+    margin-bottom: 5px;
+    background-color: rgb(210, 208, 208);
+    font-weight: 200;
+    color: black;
+    width:120px;
+    margin-left: 10px;
+}
+.form1 button{
+    padding: 10px 5px;
+    background-color: var(--col);
+    color: aliceblue;
+font-size: 10px;
+border: none;
+border-radius: 5px;
+font-weight: 700;
+}
+.sub2 .a1{
+    margin-top: 140px;
+    margin-left: 190px;
+    height: 180px;
+    width: 400px;
+    color: aliceblue;
+
+}
+.a1 p{
+    font-size: 14px;
+    padding-bottom: 15px;
+}
+.a1 h4{
+    font-size: 34px;
+    padding-bottom: 10px;
+    font-weight: 900;
+    font-family: sans-serif;
+}
+.btn{
+    display: flex;
+    gap: 5px;
+}
+ #bt1 {
+    padding: 5px;
+    color: aliceblue;
+    background-color: var(--col);
+    border: none;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 700;
+}
+#bt2 {
+    padding: 5px;
+    color: rgb(0, 5, 10);
+    background-color: white;
+    border: none;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 700;
+}
